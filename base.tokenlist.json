@@ -55,11 +55,19 @@
             "logoURI": "https://raw.githubusercontent.com/elkfinance/tokens/main/logos/base/0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb/logo.png",
             "name": "Dai Stablecoin",
             "symbol": "DAI"
+        },
+        {
+            "address": "0xf912a4A0c374a33f192d0657719cE107194573F1",
+            "chainId": 8453,
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/elkfinance/tokens/main/logos/base/0xf912a4A0c374a33f192d0657719cE107194573F1/logo.png",
+            "name": "HORMUZ",
+            "symbol": "HORMUZ"
         }
     ],
     "version": {
         "major": 69,
         "minor": 0,
-        "patch": 2
+        "patch": 3
     }
 }
